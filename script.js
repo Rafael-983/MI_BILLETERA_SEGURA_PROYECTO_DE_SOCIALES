@@ -192,4 +192,5 @@ if(count===4){$("sim-print-card").hidden=false;boom()}
 D.querySelectorAll(".sim-case").forEach(function(b){b.addEventListener("click",function(){simChoose(b.dataset.case)})});
 $("sim-retry").addEventListener("click",function(){if(simCurrent)simChoose(simCurrent)});
 $("sim-print").addEventListener("click",function(){var clear=function(){D.body.classList.remove("print-sim-card")};addEventListener("afterprint",clear,{once:true});D.body.classList.add("print-sim-card");window.print()});
+$("more-toggle").addEventListener("click",function(){var n=$("more-nav"),open=n.hidden;n.hidden=!open;this.setAttribute("aria-expanded",open?"true":"false");this.textContent=open?"Menos secciones":"Más secciones"});
 })();

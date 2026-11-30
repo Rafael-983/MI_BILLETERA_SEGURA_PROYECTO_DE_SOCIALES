@@ -182,3 +182,5 @@ body{background-image:radial-gradient(ellipse at 2% 20%,rgba(0,159,194,.08),tran
 .wrap{max-width:1040px}
 }
 @media print{.side-rail{display:none!important}}
+nav[hidden]{display:none}
+#more-nav{padding-top:0}
